@@ -1,0 +1,17 @@
+{
+  "name": "hospital-asset-tracking-system",
+  "version": "1.0.0",
+  "description": "Hospital Asset Tracking System - Firebase Initialization",
+  "type": "module",
+  "scripts": {
+    "init-firestore": "node initialize-firestore.js",
+    "start-web": "cd web-app && npm start",
+    "build-web": "cd web-app && npm run build"
+  },
+  "dependencies": {
+    "firebase": "^10.5.0"
+  },
+  "devDependencies": {},
+  "keywords": ["hospital", "asset-tracking", "iot", "firebase"],
+  "author": "Hospital IT Team"
+}
